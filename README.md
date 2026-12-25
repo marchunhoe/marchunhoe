@@ -35,7 +35,7 @@ Worked on the tuition fee payment module, including payment status tracking, tra
 ### Authentic Innovation System (AIS)
 *Laravel, PHP, MySQL*
 
-Developed user authentication, profile management and role-based account management functionalities.
+Developed a user management module for a web-based news verification system with multi-role authentication, profile management and role-based access control.
 
 ### MyPETAKOM – Membership and Event Management System
 *PHP, HTML, CSS, JavaScript, MySQL*
